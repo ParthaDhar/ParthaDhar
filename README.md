@@ -48,4 +48,4 @@ SonarQube - opengrep - grype - trivy - fail2ban - iptables / ipset
 
 ## Elsewhere
 
-[cv.parthadhar.com](https://cv.parthadhar.com) - [LinkedIn](https://www.linkedin.com/in/parthadhar/) - [parthadhar@hotmail.com](mailto:parthadhar@hotmail.com)
+[parthadhar.com](https://parthadhar.com) - [cv.parthadhar.com](https://cv.parthadhar.com) - [LinkedIn](https://www.linkedin.com/in/parthadhar/) - [parthadhar@hotmail.com](mailto:parthadhar@hotmail.com)
