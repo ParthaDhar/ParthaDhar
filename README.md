@@ -49,5 +49,3 @@ SonarQube - opengrep - grype - trivy - fail2ban - iptables / ipset
 ## Elsewhere
 
 [cv.parthadhar.com](https://cv.parthadhar.com) - [LinkedIn](https://www.linkedin.com/in/parthadhar/) - [parthadhar@hotmail.com](mailto:parthadhar@hotmail.com)
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=ParthaDhar&show_icons=true&count_private=true)
